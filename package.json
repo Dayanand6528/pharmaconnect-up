@@ -1,0 +1,15 @@
+{
+  "name": "pharmaconnect-up",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Multi-tenant pharmacy transparency platform for Uttar Pradesh (Rust Axum + React TypeScript + PostgreSQL/Supabase)",
+  "scripts": {
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "test:frontend": "npm --prefix frontend run test",
+    "dev:backend": "cargo run --manifest-path backend/Cargo.toml",
+    "test:backend": "cargo test --manifest-path backend/Cargo.toml",
+    "build:backend": "cargo build --release --manifest-path backend/Cargo.toml",
+    "templates:generate": "python scripts/generate_templates.py"
+  }
+}

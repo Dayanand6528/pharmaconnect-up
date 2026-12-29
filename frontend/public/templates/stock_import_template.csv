@@ -1,0 +1,5 @@
+medicine_name,brand_name,generic_name,composition,strength,dosage_form,pack_size,manufacturer,availability_status,mrp,quantity,public_visible
+Paracetamol Tablet 500mg,SamplePara 500,Paracetamol,Paracetamol IP 500 mg,500 mg,Tablet,Strip of 15,Sample Pharma Ltd.,in_stock,24.50,120,true
+Oral Rehydration Salts (ORS),SampleORS,ORS WHO Formula,"Sodium Chloride, Potassium Chloride, Sodium Citrate, Dextrose",21.8 g,Sachet,1 Sachet,Sample Health Labs,in_stock,21.00,80,true
+Amoxicillin Capsule 500mg,SampleMox 500,Amoxicillin,Amoxicillin Trihydrate IP 500 mg,500 mg,Capsule,Strip of 10,Sample Generics India,temporarily_unavailable,82.00,0,true
+Metformin Tablet 500mg,SampleMet 500,Metformin,Metformin Hydrochloride IP 500 mg,500 mg,Tablet,Strip of 15,Sample Care Pharma,out_of_stock,38.00,0,true
