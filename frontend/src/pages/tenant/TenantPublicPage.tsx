@@ -40,6 +40,16 @@ export function TenantPublicPage({ tenantHost }: { tenantHost: string }) {
       tenantHost,
     })
       .then((res) => {
+        if (
+          !res ||
+          typeof res !== 'object' ||
+          typeof res.public_display_name !== 'string' ||
+          !res.disclaimers ||
+          !Array.isArray(res.inventory)
+        ) {
+          setError('Public pharmacy API is not connected or returned an invalid response.');
+          return;
+        }
         setData(res);
         document.title = `${res.public_display_name} — Public Pharmacy Information`;
       })

@@ -35,7 +35,13 @@ export function DirectoryPage() {
     if (q.trim()) params.set('q', q.trim());
     if (category !== 'all') params.set('category', category);
     apiRequest<{ items: DirectoryItem[] }>(`/api/v1/public/directory?${params.toString()}`)
-      .then((res) => setItems(res.items || []))
+      .then((res) => {
+        if (!res || typeof res !== 'object' || !Array.isArray(res.items)) {
+          setError('Public API backend is not connected yet. Deploy the Rust API and set VITE_API_BASE_URL in Vercel.');
+          return;
+        }
+        setItems(res.items);
+      })
       .catch((e) => setError(e.message || 'Unable to load directory (ensure Rust API and DB are running).'))
       .finally(() => setLoading(false));
   };

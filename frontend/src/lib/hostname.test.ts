@@ -31,4 +31,9 @@ describe('parseHostHint', () => {
     expect(res.isTenantHost).toBe(true);
     expect(res.slug).toBeNull();
   });
+
+  it('keeps default *.vercel.app host on the main platform site when root domain is placeholder', () => {
+    expect(parseHostHint('frontend-1gso.vercel.app', 'PLATFORM_ROOT_DOMAIN').isTenantHost).toBe(false);
+    expect(parseHostHint('pharmacy.CUSTOM_DOMAIN', 'myplatform.example').isTenantHost).toBe(true);
+  });
 });

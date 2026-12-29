@@ -38,7 +38,8 @@ export function parseHostHint(
     host === root ||
     host === `www.${root}` ||
     host === 'localhost' ||
-    host === '127.0.0.1'
+    host === '127.0.0.1' ||
+    (root === 'platform_root_domain' && host.endsWith('.vercel.app'))
   ) {
     return { isTenantHost: false, tenantHost: null, slug: null };
   }
