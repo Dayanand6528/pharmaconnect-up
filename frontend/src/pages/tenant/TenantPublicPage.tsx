@@ -98,25 +98,9 @@ export function TenantPublicPage({ tenantHost }: { tenantHost: string }) {
   };
 
   return (
-    <div className="min-h-screen bg-slate-50">
-      {/* Subtle Non-Government Transparency Header Bar */}
-      <div className="bg-navy-900 text-slate-100 text-xs py-2 px-4 no-print">
-        <div className="mx-auto max-w-5xl flex items-center justify-between gap-3">
-          <span>{lang === 'en' ? data.disclaimers.platform_en : data.disclaimers.platform_hi}</span>
-          <Button
-            variant="ghost"
-            size="sm"
-            onClick={toggleLang}
-            className="text-white hover:bg-navy-800 shrink-0 min-h-[30px] px-2.5 text-xs"
-          >
-            <Globe className="h-3.5 w-3.5" />
-            {lang === 'en' ? 'हिंदी' : 'English'}
-          </Button>
-        </div>
-      </div>
-
+    <div className="min-h-screen bg-[#F6F9FA]">
       {/* Pharmacy Identity Header */}
-      <header className="bg-white border-b border-slate-200">
+      <header className="bg-white border-b border-slate-200/90 shadow-[0_1px_3px_rgba(11,51,60,0.04)]">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 py-6 sm:py-8">
           <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
             <div>
@@ -138,8 +122,8 @@ export function TenantPublicPage({ tenantHost }: { tenantHost: string }) {
                 </span>
               </p>
             </div>
-            <div className="shrink-0 flex flex-col items-start sm:items-end gap-1.5 text-xs text-slate-600">
-              <div className="rounded-md border border-slate-200 bg-slate-50 px-3 py-2">
+            <div className="shrink-0 flex flex-col items-start sm:items-end gap-2 text-xs text-slate-600">
+              <div className="rounded-lg border border-navy-100 bg-navy-50/60 px-3 py-2">
                 <div className="text-[11px] uppercase tracking-wide text-slate-500">
                   {t.publicPage.lastUpdated[lang]}
                 </div>
@@ -147,10 +131,16 @@ export function TenantPublicPage({ tenantHost }: { tenantHost: string }) {
                   {formatIST(data.last_stock_published_at)}
                 </div>
               </div>
-              <Button variant="outline" size="sm" onClick={() => window.print()} className="no-print">
-                <Printer className="h-3.5 w-3.5" />
-                {lang === 'en' ? 'Print page' : 'पृष्ठ प्रिंट करें'}
-              </Button>
+              <div className="flex items-center gap-2 no-print">
+                <Button variant="outline" size="sm" onClick={toggleLang}>
+                  <Globe className="h-3.5 w-3.5" />
+                  {lang === 'en' ? 'हिंदी' : 'English'}
+                </Button>
+                <Button variant="outline" size="sm" onClick={() => window.print()}>
+                  <Printer className="h-3.5 w-3.5" />
+                  {lang === 'en' ? 'Print page' : 'पृष्ठ प्रिंट करें'}
+                </Button>
+              </div>
             </div>
           </div>
         </div>
@@ -459,7 +449,7 @@ export function TenantPublicPage({ tenantHost }: { tenantHost: string }) {
         <Card className="print-poster">
           <CardContent className="flex flex-col sm:flex-row items-center gap-6 py-6">
             <div className="rounded-lg border-2 border-navy-900 p-3 bg-white shrink-0">
-              <QRCodeSVG value={data.public_url} size={136} fgColor="#0B2545" bgColor="#FFFFFF" level="M" />
+              <QRCodeSVG value={data.public_url} size={136} fgColor="#0B333C" bgColor="#FFFFFF" level="M" />
             </div>
             <div className="text-center sm:text-left space-y-1.5">
               <div className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-trust-700">

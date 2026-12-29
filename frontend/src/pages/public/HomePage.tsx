@@ -210,15 +210,15 @@ export function HomePage() {
   return (
     <div>
       {/* Hero */}
-      <section className="bg-white border-b border-slate-200">
+      <section className="bg-gradient-to-b from-navy-50/70 via-white to-white border-b border-slate-200/80">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 py-12 sm:py-20 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 space-y-5 min-w-0">
-            <span className="inline-block rounded-full border border-navy-100 bg-navy-50 px-3 py-1 text-xs font-semibold text-navy-800">
+            <span className="inline-block rounded-full border border-navy-200/80 bg-white px-3.5 py-1 text-xs font-semibold text-navy-800 shadow-[0_1px_2px_rgba(11,51,60,0.05)]">
               {isHi
                 ? 'उत्तर प्रदेश के लिए बहु-किरायेदार फार्मेसी पारदर्शिता मंच'
                 : 'Multi-Tenant Pharmacy Transparency SaaS · Uttar Pradesh'}
             </span>
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-navy-900 leading-tight">
+            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-navy-900 leading-[1.14]">
               {isHi
                 ? 'हर फार्मेसी के लिए स्पष्ट, सार्वजनिक और सुरक्षित सूचना वेबसाइट।'
                 : 'Independent public disclosure websites for pharmacies in Uttar Pradesh.'}
@@ -240,11 +240,11 @@ export function HomePage() {
                 </Button>
               </Link>
             </div>
-            <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-xs font-medium text-navy-700 pt-1">
-              <a href="#official-notice" className="underline underline-offset-4 hover:text-navy-900 min-h-[32px] inline-flex items-center">
+            <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs font-semibold text-navy-700 pt-1">
+              <a href="#official-notice" className="underline decoration-navy-200 underline-offset-4 hover:text-navy-900 hover:decoration-navy-600 min-h-[32px] inline-flex items-center">
                 {isHi ? 'UP FSDA सूचना समाचार पढ़ें ↓' : 'Read UP FSDA notice summary ↓'}
               </a>
-              <a href="#licensing-details" className="underline underline-offset-4 hover:text-navy-900 min-h-[32px] inline-flex items-center">
+              <a href="#licensing-details" className="underline decoration-navy-200 underline-offset-4 hover:text-navy-900 hover:decoration-navy-600 min-h-[32px] inline-flex items-center">
                 {isHi ? 'दिखाए जाने वाले लाइसेंस विवरण ↓' : 'See required licensing details ↓'}
               </a>
             </div>
@@ -256,22 +256,22 @@ export function HomePage() {
           </div>
 
           <div className="lg:col-span-5 min-w-0">
-            <Card className="border-navy-100 bg-slate-50 overflow-hidden">
+            <Card className="border-navy-100/90 bg-white overflow-hidden shadow-[0_8px_24px_rgba(11,51,60,0.06)]">
               <CardContent className="p-5 sm:p-6 space-y-4">
-                <div className="text-xs font-semibold uppercase tracking-wider text-slate-500">
+                <div className="text-xs font-semibold uppercase tracking-wider text-navy-700">
                   Generic URL Architecture (Placeholders)
                 </div>
                 <div className="space-y-2 font-mono text-xs">
-                  <div className="rounded bg-white border border-slate-200 px-3 py-2 text-navy-900 break-all">
+                  <div className="rounded-lg bg-slate-50 border border-slate-200/80 px-3 py-2 text-navy-900 break-all">
                     https://PLATFORM_ROOT_DOMAIN
                   </div>
-                  <div className="rounded bg-white border border-slate-200 px-3 py-2 text-navy-900 break-all">
+                  <div className="rounded-lg bg-slate-50 border border-slate-200/80 px-3 py-2 text-navy-900 break-all">
                     https://PLATFORM_ROOT_DOMAIN/dashboard
                   </div>
-                  <div className="rounded bg-white border border-slate-200 px-3 py-2 text-navy-900 break-all">
+                  <div className="rounded-lg bg-slate-50 border border-slate-200/80 px-3 py-2 text-navy-900 break-all">
                     https://PLATFORM_ROOT_DOMAIN/admin
                   </div>
-                  <div className="rounded bg-trust-50 border border-trust-100 px-3 py-2 text-trust-700 font-semibold break-all">
+                  <div className="rounded-lg bg-trust-50 border border-trust-100 px-3 py-2 text-trust-700 font-semibold break-all">
                     https://TENANT_SUBDOMAIN.PLATFORM_ROOT_DOMAIN
                   </div>
                 </div>
@@ -285,17 +285,17 @@ export function HomePage() {
       </section>
 
       {/* Reported Official Notice & News Summary */}
-      <section id="official-notice" className="bg-amber-50/60 border-b border-amber-200/80 scroll-mt-16">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 py-12 sm:py-14 space-y-6">
+      <section id="official-notice" className="bg-navy-50/45 border-b border-navy-100/80 scroll-mt-16">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 py-12 sm:py-16 space-y-6">
           <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3">
-            <div className="space-y-1.5 max-w-3xl">
-              <span className="inline-flex items-center gap-1.5 rounded-full border border-amber-300 bg-white px-3 py-1 text-xs font-semibold text-amber-900">
-                <Newspaper className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+            <div className="space-y-2 max-w-3xl">
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-navy-200 bg-white px-3 py-1 text-xs font-semibold text-navy-800">
+                <Newspaper className="h-3.5 w-3.5 shrink-0 text-navy-600" aria-hidden="true" />
                 {isHi
                   ? 'आधिकारिक सूचना समाचार सारांश (द्वितीयक स्रोतों पर आधारित)'
                   : 'Official Notice News Summary (Based on Press Reports)'}
               </span>
-              <h2 className="text-2xl font-bold text-navy-900">
+              <h2 className="text-2xl sm:text-3xl font-bold text-navy-900 tracking-tight">
                 {isHi
                   ? 'UP FSDA वेबसाइट व काउंटर QR निर्देश (2026) — समाचार अपडेट'
                   : 'UP FSDA Pharmacy Website & QR Notice (2026) — Reported Update'}
@@ -309,14 +309,14 @@ export function HomePage() {
           </div>
 
           {/* Key Facts Grid */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
             {noticeFacts.map((fact) => (
-              <Card key={fact.label} className="border-amber-200 bg-white">
+              <Card key={fact.label} className="border-navy-100/90 bg-white">
                 <CardContent className="p-4 space-y-1">
-                  <div className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">
+                  <div className="text-[11px] font-semibold uppercase tracking-wide text-navy-700">
                     {fact.label}
                   </div>
-                  <div className="text-sm font-medium text-navy-900 leading-snug break-words">
+                  <div className="text-sm font-medium text-slate-900 leading-snug break-words">
                     {fact.value}
                   </div>
                 </CardContent>
@@ -326,16 +326,16 @@ export function HomePage() {
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
             {/* Timeline */}
-            <Card className="lg:col-span-7 border-slate-200 bg-white">
-              <CardContent className="p-5 space-y-4">
+            <Card className="lg:col-span-7 border-slate-200/90 bg-white">
+              <CardContent className="p-5 sm:p-6 space-y-4">
                 <h3 className="text-base font-semibold text-navy-900 flex items-center gap-2">
-                  <Calendar className="h-4 w-4 text-navy-700 shrink-0" aria-hidden="true" />
+                  <Calendar className="h-4 w-4 text-navy-600 shrink-0" aria-hidden="true" />
                   {isHi ? 'प्रमुख तिथियाँ और रिपोर्ट की गई कार्रवाई' : 'Reported Timeline & Enforcement Activity'}
                 </h3>
-                <ol className="space-y-3 border-l-2 border-navy-100 pl-4">
+                <ol className="space-y-3.5 border-l-2 border-navy-100 pl-4">
                   {timelineItems.map((item) => (
                     <li key={item.date} className="space-y-0.5">
-                      <div className="text-xs font-bold text-navy-800">{item.date}</div>
+                      <div className="text-xs font-bold text-navy-700">{item.date}</div>
                       <p className="text-sm text-slate-700 leading-relaxed">{item.text}</p>
                     </li>
                   ))}
@@ -345,8 +345,8 @@ export function HomePage() {
 
             {/* Sources & Verification Disclaimer */}
             <div className="lg:col-span-5 space-y-4">
-              <Card className="border-slate-200 bg-white">
-                <CardContent className="p-5 space-y-3">
+              <Card className="border-slate-200/90 bg-white">
+                <CardContent className="p-5 sm:p-6 space-y-3">
                   <h3 className="text-base font-semibold text-navy-900">
                     {isHi ? 'समाचार और संदर्भ स्रोत' : 'Press & Reference Sources'}
                   </h3>
@@ -357,7 +357,7 @@ export function HomePage() {
                           href={src.url}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="group flex items-start justify-between gap-2 rounded-md border border-slate-200 px-3 py-2.5 text-xs font-medium text-navy-800 hover:bg-navy-50 hover:border-navy-200 transition-colors min-h-[44px]"
+                          className="group flex items-start justify-between gap-2 rounded-lg border border-slate-200/90 px-3 py-2.5 text-xs font-medium text-navy-800 hover:bg-navy-50 hover:border-navy-200 transition-colors min-h-[44px]"
                         >
                           <span className="leading-snug">{src.title}</span>
                           <ExternalLink className="h-3.5 w-3.5 shrink-0 text-slate-400 group-hover:text-navy-700 mt-0.5" aria-hidden="true" />
@@ -368,16 +368,16 @@ export function HomePage() {
                 </CardContent>
               </Card>
 
-              <div className="rounded-lg border border-amber-300 bg-amber-100/70 p-4 flex items-start gap-2.5 text-xs text-amber-950 leading-relaxed">
-                <AlertTriangle className="h-4 w-4 shrink-0 text-amber-700 mt-0.5" aria-hidden="true" />
+              <div className="rounded-xl border border-navy-200/80 bg-white p-4 flex items-start gap-2.5 text-xs text-slate-700 leading-relaxed shadow-[0_1px_2px_rgba(11,51,60,0.03)]">
+                <AlertTriangle className="h-4 w-4 shrink-0 text-navy-600 mt-0.5" aria-hidden="true" />
                 <p>
                   {isHi ? (
                     <>
-                      <strong>स्वतंत्र मंच अस्वीकरण:</strong> यह सरकारी पोर्टल नहीं है और UPFSDA से संबद्ध नहीं है। यहाँ दिया गया सारांश समाचार रिपोर्टों पर आधारित है — हस्ताक्षरित मूल परिपत्र PDF यहाँ स्वतंत्र रूप से सत्यापित नहीं किया गया है। किसी भी अंतिम निर्णय से पहले अपने <strong>ज़िला ड्रग इंस्पेक्टर</strong> या विधिक सलाहकार से पुष्टि करें।
+                      <strong className="text-navy-900">स्वतंत्र मंच अस्वीकरण:</strong> यह सरकारी पोर्टल नहीं है और UPFSDA से संबद्ध नहीं है। यहाँ दिया गया सारांश समाचार रिपोर्टों पर आधारित है — हस्ताक्षरित मूल परिपत्र PDF यहाँ स्वतंत्र रूप से सत्यापित नहीं किया गया है। किसी भी अंतिम निर्णय से पहले अपने <strong>ज़िला ड्रग इंस्पेक्टर</strong> या विधिक सलाहकार से पुष्टि करें।
                     </>
                   ) : (
                     <>
-                      <strong>Independent Platform Notice:</strong> PharmaConnect UP is a private software platform, not a government portal or UPFSDA website. This summary is compiled from press reports—the original signed circular PDF has not been independently verified here. Always confirm exact requirements with your <strong>District Drug Inspector</strong> or legal counsel.
+                      <strong className="text-navy-900">Independent Platform Notice:</strong> PharmaConnect UP is a private software platform, not a government portal or UPFSDA website. This summary is compiled from press reports—the original signed circular PDF has not been independently verified here. Always confirm exact requirements with your <strong>District Drug Inspector</strong> or legal counsel.
                     </>
                   )}
                 </p>

@@ -2,7 +2,6 @@ import React, { useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { Globe, LogOut, Menu, X } from 'lucide-react';
 import { BrandLogo } from './BrandLogo';
-import { DisclaimerBanner } from './DisclaimerBanner';
 import { Button } from './ui/primitives';
 import { useAuth } from '@/lib/auth';
 import { useI18n } from '@/i18n';
@@ -34,8 +33,7 @@ export function DashboardLayout({
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-slate-50">
-      <DisclaimerBanner />
+    <div className="min-h-screen flex flex-col bg-[#F6F9FA]">
       <div className="flex flex-1">
         {/* Desktop Sidebar */}
         <aside className="hidden lg:flex w-64 shrink-0 flex-col border-r border-slate-200 bg-white no-print">

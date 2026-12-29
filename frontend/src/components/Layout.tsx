@@ -2,7 +2,6 @@ import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Globe, Menu, X } from 'lucide-react';
 import { BrandLogo } from './BrandLogo';
-import { DisclaimerBanner } from './DisclaimerBanner';
 import { Button } from './ui/primitives';
 import { useI18n } from '@/i18n';
 import { useAuth } from '@/lib/auth';
@@ -23,9 +22,8 @@ export function Layout({ children }: { children: React.ReactNode }) {
   ];
 
   return (
-    <div className="min-h-screen flex flex-col bg-slate-50">
-      <DisclaimerBanner />
-      <header className="sticky top-0 z-30 border-b border-slate-200 bg-white">
+    <div className="min-h-screen flex flex-col bg-[#F6F9FA]">
+      <header className="sticky top-0 z-30 border-b border-slate-200/80 bg-white/95 backdrop-blur-md shadow-[0_1px_3px_rgba(11,51,60,0.04)]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
           <Link to="/" className="shrink-0">
             <BrandLogo />

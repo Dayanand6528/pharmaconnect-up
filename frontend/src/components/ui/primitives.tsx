@@ -14,10 +14,10 @@ export function Button({
   ...props
 }: ButtonProps) {
   const variants = {
-    primary: 'bg-navy-900 text-white hover:bg-navy-800 border border-navy-900',
-    secondary: 'bg-slate-100 text-slate-900 hover:bg-slate-200 border border-slate-200',
-    outline: 'bg-white text-navy-900 hover:bg-slate-50 border border-slate-300',
-    ghost: 'bg-transparent text-slate-700 hover:bg-slate-100 border border-transparent',
+    primary: 'bg-navy-900 text-white hover:bg-navy-800 border border-navy-900 shadow-[0_1px_2px_rgba(11,51,60,0.16)]',
+    secondary: 'bg-navy-50 text-navy-900 hover:bg-navy-100 border border-navy-100',
+    outline: 'bg-white text-navy-900 hover:bg-navy-50/70 border border-slate-300/90',
+    ghost: 'bg-transparent text-slate-700 hover:bg-navy-50/80 hover:text-navy-900 border border-transparent',
     danger: 'bg-red-700 text-white hover:bg-red-800 border border-red-700',
     success: 'bg-trust-600 text-white hover:bg-trust-700 border border-trust-600',
   };
@@ -30,7 +30,7 @@ export function Button({
     <button
       type={type}
       className={cn(
-        'inline-flex items-center justify-center gap-2 rounded-md font-medium transition-colors disabled:opacity-50 disabled:cursor-not-allowed',
+        'inline-flex items-center justify-center gap-2 rounded-lg font-medium transition-all duration-150 disabled:opacity-50 disabled:cursor-not-allowed',
         variants[variant],
         sizes[size],
         className
@@ -43,7 +43,7 @@ export function Button({
 export function Card({ className, ...props }: React.HTMLAttributes<HTMLDivElement>) {
   return (
     <div
-      className={cn('rounded-lg border border-slate-200 bg-white shadow-sm', className)}
+      className={cn('rounded-xl border border-slate-200/90 bg-white shadow-[0_1px_3px_rgba(11,51,60,0.04)]', className)}
       {...props}
     />
   );
